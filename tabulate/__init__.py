@@ -1106,7 +1106,7 @@ def _visible_width(s):
         # when already a string, it could contain terminal sequences,
         # wcwidth >= 0.3.0 handles ANSI codes internally,
         if hasattr(wcwidth, "width"):
-            return wcwidth.width(str(s))
+            return wcwidth.wcswidth(str(s))
         # while previous versions need them stripped first.
         if isinstance(s, (str, bytes)):
             return wcwidth.wcswidth(_strip_ansi(str(s)))
