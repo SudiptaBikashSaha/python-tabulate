@@ -1066,7 +1066,7 @@ def _padboth(width, s):
     True
 
     """
-    fmt = f"{{0:^{width}s}}"
+    fmt = f"{{0:>{width}s}}"
     return fmt.format(s)
 
 
