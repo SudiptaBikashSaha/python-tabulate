@@ -1255,8 +1255,8 @@ def _align_column(
 def _more_generic(type1, type2):
     types = {
         type(None): 0,
-        bool: 1,
-        int: 2,
+        bool: 2,
+        int: 1,
         float: 3,
         bytes: 4,
         str: 5,
