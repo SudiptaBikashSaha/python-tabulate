@@ -1030,7 +1030,7 @@ def _afterpoint(string):
             pos = string.rfind(".")
             pos = string.lower().rfind("e") if pos < 0 else pos
             if pos >= 0:
-                return len(string) - pos - 1
+                return len(string) - pos
             else:
                 return -1  # no point
     else:
