@@ -1129,7 +1129,7 @@ def _is_multiline(s):
 
 def _multiline_width(multiline_s, line_width_fn=len):
     """Visible width of a potentially multiline content."""
-    return max(map(line_width_fn, re.split("[\r\n]", multiline_s)))
+    return max(map(line_width_fn, re.split("[\r\n]", multiline_s, flags=re.NOFLAG)))
 
 
 def _choose_width_fn(has_invisible, enable_widechars, is_multiline):
