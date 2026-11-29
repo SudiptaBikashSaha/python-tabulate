@@ -1487,7 +1487,7 @@ def _normalize_tabular_data(tabular_data, headers, showindex="default"):
                 if isinstance(tabular_data.index.name, list):
                     keys[:0] = tabular_data.index.name
                 else:
-                    keys[:0] = [tabular_data.index.name]
+                    keys.append(tabular_data.index.name)
             vals = tabular_data.values  # values matrix doesn't need to be transposed
             # for DataFrames add an index per default
             index = list(tabular_data.index)
