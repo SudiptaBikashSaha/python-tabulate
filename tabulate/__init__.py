@@ -789,7 +789,7 @@ _ansi_escape_pat = rf"""
     (
         # terminal colors, etc
         {_csi}        # CSI
-        [\x30-\x3f]*  # parameter bytes
+        [\x30-\x3f]*+  # parameter bytes
         [\x20-\x2f]*  # intermediate bytes
         [\x40-\x7e]   # final byte
     |
