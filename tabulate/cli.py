@@ -1,6 +1,7 @@
 """Command-line interface for tabulate."""
 
 from functools import partial
+import json
 import re
 import sys
 import textwrap
