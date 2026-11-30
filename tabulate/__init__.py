@@ -159,7 +159,7 @@ def _grid_segment_with_colons(colwidth, align):
     column's alignment in a grid table."""
     width = colwidth
     if align == "right":
-        return ("=" * (width - 1)) + ":"
+        return ":" + ("=" * (width - 1))
     elif align == "center":
         return ":" + ("=" * (width - 2)) + ":"
     elif align == "left":
