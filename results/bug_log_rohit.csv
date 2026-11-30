@@ -1,0 +1,11 @@
+bug_id,branch,owner,category,file,line,change,expected_stage,local_lint,local_format,local_tests,pr_number,notes
+01,bug-01-afterpoint-off-by-one,Rohit,C1,tabulate/__init__.py,1033,"len(string) - pos - 1 -> len(string) - pos",S2,pass,pass,fail (78),1,"table expected 97 failures; actual was 78 (same code location, counts differ)"
+02,bug-02-expand-iterable-short,Rohit,C1,tabulate/__init__.py,2491,"[default] * (num_desired - len(original)) -> [default] * (num_desired - len(original) - 1)",S2,pass,pass,fail (2),2,
+03,bug-03-padboth-right-align,Rohit,C1,tabulate/__init__.py,1069,"fmt = f""{0:^{width}s}"" -> fmt = f""{0:>{width}s}""",S2,pass,pass,fail (27),3,
+04,bug-04-bool-int-rank-swap,Rohit,C1,tabulate/__init__.py,1258-1259,"bool: 1, int: 2 -> bool: 2, int: 1 (invtypes unchanged)",S2,pass,pass,fail (64),4,table expected 65 failures; actual was 64
+05,bug-05-pipe-center-width,Rohit,C2,tabulate/__init__.py,141,"return "":"" + (""-"" * (w - 2)) + "":"" -> return "":"" + (""-"" * (w - 1)) + "":""",none,pass,pass,pass,5,deliberately uncaught bug; no test exercises this line
+06,bug-06-grid-right-colon,Rohit,C2,tabulate/__init__.py,162,"return (""="" * (width - 1)) + "":"" -> return "":"" + (""="" * (width - 1))",S2,pass,pass,fail (4),14,"table expected 5 failures; actual was 4. PR numbering jumped to 14 (other PRs opened by Sudipta in between)"
+07,bug-07-jira-header-separator,Rohit,C2,tabulate/__init__.py,548,"headerrow=DataRow(""||"", ""||"", ""||"") -> headerrow=DataRow(""|"", ""|"", ""|"")",S2,pass,pass,fail (2),15,
+08,bug-08-unused-import,Rohit,C6,tabulate/cli.py,4,inserted import json between partial and re imports,S1,"fail (F401, F811)",pass,pass,16,"table expected only F401; ruff also flagged F811 because _read_jsonl_file() has a pre-existing local import json that gets redefined"
+09,bug-09-undefined-name-untested,Rohit,C6,tabulate/__init__.py,1346,"return f""{val}"" -> return f""{value}"" (in _format float except branch)",S1,fail (F821),pass,pass,17,
+10,bug-10-format-violation,Rohit,C6,tabulate/__init__.py,145,"return ""-"" * w -> return ""-""*w",S1,pass,fail,pass,18,
