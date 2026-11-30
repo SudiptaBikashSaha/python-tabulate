@@ -142,7 +142,7 @@ def _pipe_segment_with_colons(align, colwidth):
     elif align == "left":
         return ":" + ("-" * (w - 1))
     else:
-        return "-" * w
+        return "-"*w
 
 
 def _pipe_line_with_colons(colwidths, colaligns):
