@@ -1343,7 +1343,7 @@ def _format(val, valtype, floatfmt, intfmt, missingval="", has_invisible=True):
             try:
                 formatted_val = format(float(raw_val), floatfmt)
             except (ValueError, TypeError):
-                return f"{val}"
+                return f"{value}"
             return val.replace(raw_val, formatted_val)
         else:
             if isinstance(val, str) and "," in val:
