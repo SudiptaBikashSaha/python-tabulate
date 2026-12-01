@@ -1,0 +1,2 @@
+# Pinned charting dependency for scripts/make_charts.py (not used by the CI/CT pipeline itself).
+matplotlib==3.11.2
