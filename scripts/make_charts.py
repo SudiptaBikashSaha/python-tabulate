@@ -152,10 +152,23 @@ def _plot_cumulative(stage_rows, costs, out_path, plt):
         cumulative_time.append(running_time)
         cumulative_caught.append(len(caught_bug_ids))
 
+    total_bugs = len(stage_rows)
     fig, ax = plt.subplots(figsize=(6, 4))
-    ax.plot(cumulative_time, cumulative_caught, marker="o", color="black")
+    # start at the origin so the y axis is not truncated
+    ax.plot([0.0, *cumulative_time], [0, *cumulative_caught], marker="o", color="black")
     for stage, x, y in zip(STAGES, cumulative_time, cumulative_caught):
-        ax.annotate(stage, (x, y), textcoords="offset points", xytext=(5, 5))
+        ax.annotate(stage, (x, y), textcoords="offset points", xytext=(5, -12))
+    ax.axhline(total_bugs, color="black", linestyle="--", linewidth=0.8)
+    ax.annotate(
+        f"{total_bugs} planted bugs",
+        (0, total_bugs),
+        textcoords="offset points",
+        xytext=(5, 4),
+        fontsize=8,
+    )
+    ax.set_xlim(left=0)
+    ax.set_ylim(0, total_bugs + 1)
+    ax.yaxis.get_major_locator().set_params(integer=True)
     ax.set_xlabel("Cumulative median compute time (s)")
     ax.set_ylabel("Distinct bugs caught so far")
     ax.set_title("Cumulative detection vs. cumulative time (S1 -> S5)")

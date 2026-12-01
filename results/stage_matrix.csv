@@ -9,3 +9,11 @@ bug_id,category,expected_stage,S1,S2,S3,S4,S5,caught_by_any,caught_by_S2_only_ba
 08,C6,S1,FAIL,pass,pass,pass,pass,yes,no,520.0,381.0
 09,C6,S1,FAIL,pass,pass,pass,pass,yes,no,507.0,378.0
 10,C6,S1,FAIL,pass,pass,pass,pass,yes,no,344.0,233.0
+11,C3,"S3, S4 (extras jobs)",pass,pass,FAIL,FAIL,pass,yes,no,420.0,299.0
+12,C3,"S3, S4 (extras jobs)",pass,pass,FAIL,FAIL,pass,yes,no,493.0,391.0
+13,C3,"S3, S4 (extras jobs)",pass,pass,FAIL,FAIL,pass,yes,no,340.0,253.0
+14,C4,S4 (py3.10 job),pass,pass,pass,FAIL,pass,yes,no,470.0,351.0
+15,C4,S4 (py3.10 job),pass,pass,pass,FAIL,pass,yes,no,445.0,397.0
+16,C5,S5,pass,pass,pass,pass,FAIL,yes,no,470.0,347.0
+17,C5,"S3 (coverage < 93%), S5",pass,pass,pass,pass,FAIL,yes,no,507.0,469.0
+18,C5,S5 (uncertain),pass,pass,pass,pass,pass,no,no,343.0,417.0

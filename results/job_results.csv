@@ -89,6 +89,78 @@ bug,10,bug-10-format-violation,18,46363937217,e8b7e8fdc4ad646106cb19bf419b1b197c
 bug,10,bug-10-format-violation,18,46363937217,e8b7e8fdc4ad646106cb19bf419b1b197cbe7b40,"S4 matrix (py3.12, full)",S4,py3.12,full,success,15.0
 bug,10,bug-10-format-violation,18,46363937217,e8b7e8fdc4ad646106cb19bf419b1b197cbe7b40,S3 coverage gate (core + extras),S3,,,success,24.0
 bug,10,bug-10-format-violation,18,46363937217,e8b7e8fdc4ad646106cb19bf419b1b197cbe7b40,"S4 matrix (py3.14, full)",S4,py3.14,full,success,16.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,S1 lint,S1,,,success,10.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,S5 mutation (mutmut),S5,,,success,296.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S4 matrix (py3.12, none)",S4,py3.12,none,success,10.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S4 matrix (py3.12, full)",S4,py3.12,full,failure,23.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S4 matrix (py3.14, full)",S4,py3.14,full,failure,21.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S4 matrix (py3.10, none)",S4,py3.10,none,success,15.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S4 matrix (py3.14, none)",S4,py3.14,none,success,12.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,"S2 tests (py3.13, no extras)",S2,,,success,7.0
+bug,11,bug-11-pandas-index-name-position,6,46314678432,fd4c0f448b8b425e2dc40729d3b83681bbeb2253,S3 coverage gate (core + extras),S3,,,failure,26.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,S1 lint,S1,,,success,12.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,S3 coverage gate (core + extras),S3,,,failure,26.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S4 matrix (py3.14, none)",S4,py3.14,none,success,8.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S2 tests (py3.13, no extras)",S2,,,success,15.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S4 matrix (py3.12, full)",S4,py3.12,full,failure,20.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,S5 mutation (mutmut),S5,,,success,364.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S4 matrix (py3.10, none)",S4,py3.10,none,success,14.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S4 matrix (py3.14, full)",S4,py3.14,full,failure,22.0
+bug,12,bug-12-numpy-recarray-sorted-headers,7,46314685678,e5b48526432c6bbe40d2e6740a8a5f9d94c04238,"S4 matrix (py3.12, none)",S4,py3.12,none,success,12.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,S1 lint,S1,,,success,15.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,S3 coverage gate (core + extras),S3,,,failure,30.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S2 tests (py3.13, no extras)",S2,,,success,9.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S4 matrix (py3.10, none)",S4,py3.10,none,success,14.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S4 matrix (py3.14, full)",S4,py3.14,full,failure,19.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,S5 mutation (mutmut),S5,,,success,210.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S4 matrix (py3.14, none)",S4,py3.14,none,success,9.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S4 matrix (py3.12, none)",S4,py3.12,none,success,17.0
+bug,13,bug-13-wcwidth-legacy-api,8,46314693674,60acf3d139f4cb0073765ea2e937d6a81f870642,"S4 matrix (py3.12, full)",S4,py3.12,full,failure,17.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,S1 lint,S1,,,success,13.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,S5 mutation (mutmut),S5,,,success,332.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,S3 coverage gate (core + extras),S3,,,success,29.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S4 matrix (py3.12, full)",S4,py3.12,full,success,19.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S4 matrix (py3.14, full)",S4,py3.14,full,success,23.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S4 matrix (py3.14, none)",S4,py3.14,none,success,15.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S4 matrix (py3.10, none)",S4,py3.10,none,failure,13.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S2 tests (py3.13, no extras)",S2,,,success,15.0
+bug,14,bug-14-possessive-regex-py311,9,46314700201,52acd36482849e20da93d1b0de1f7eb0be67be58,"S4 matrix (py3.12, none)",S4,py3.12,none,success,11.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,S3 coverage gate (core + extras),S3,,,success,25.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,S1 lint,S1,,,success,13.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,S5 mutation (mutmut),S5,,,success,323.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S2 tests (py3.13, no extras)",S2,,,success,8.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S4 matrix (py3.12, none)",S4,py3.12,none,success,12.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S4 matrix (py3.12, full)",S4,py3.12,full,success,18.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S4 matrix (py3.14, none)",S4,py3.14,none,success,7.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S4 matrix (py3.10, none)",S4,py3.10,none,failure,17.0
+bug,15,bug-15-re-noflag-py311,10,46314722123,8a93e4911f471d45cba6112d31964bed7cf81839,"S4 matrix (py3.14, full)",S4,py3.14,full,success,22.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,S5 mutation (mutmut),S5,,,failure,338.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S2 tests (py3.13, no extras)",S2,,,success,11.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,S1 lint,S1,,,success,13.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,S3 coverage gate (core + extras),S3,,,success,22.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S4 matrix (py3.12, none)",S4,py3.12,none,success,7.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S4 matrix (py3.12, full)",S4,py3.12,full,success,19.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S4 matrix (py3.14, full)",S4,py3.14,full,success,22.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S4 matrix (py3.14, none)",S4,py3.14,none,success,19.0
+bug,16,bug-16-weaken-assert-equal,11,46314728989,bb5781632b68a2d4dec7c49cb09500756084ad45,"S4 matrix (py3.10, none)",S4,py3.10,none,success,19.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S2 tests (py3.13, no extras)",S2,,,success,11.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S4 matrix (py3.12, full)",S4,py3.12,full,success,18.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,S5 mutation (mutmut),S5,,,failure,372.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,S3 coverage gate (core + extras),S3,,,success,30.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S4 matrix (py3.14, full)",S4,py3.14,full,success,24.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,S1 lint,S1,,,success,15.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S4 matrix (py3.14, none)",S4,py3.14,none,success,11.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S4 matrix (py3.12, none)",S4,py3.12,none,success,10.0
+bug,17,bug-17-delete-textwrapper-tests,12,46314736790,807c9ca0ec45084efcdd09fc154a84903decafe5,"S4 matrix (py3.10, none)",S4,py3.10,none,success,16.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,S1 lint,S1,,,success,10.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S4 matrix (py3.12, none)",S4,py3.12,none,success,11.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S2 tests (py3.13, no extras)",S2,,,success,9.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,S5 mutation (mutmut),S5,,,success,225.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S4 matrix (py3.14, full)",S4,py3.14,full,success,22.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S4 matrix (py3.12, full)",S4,py3.12,full,success,16.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,S3 coverage gate (core + extras),S3,,,success,28.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S4 matrix (py3.14, none)",S4,py3.14,none,success,10.0
+bug,18,bug-18-delete-internal-tests,13,46314744460,fcc6427915d8f56e7fd1b9a035c7ca5bd015480b,"S4 matrix (py3.10, none)",S4,py3.10,none,success,12.0
 baseline,,master,,42967386121,d7197eb20a25b7487ceac7bd195e7ef129bfb67e,S5 mutation (mutmut),S5,,,success,287.0
 baseline,,master,,42967386121,d7197eb20a25b7487ceac7bd195e7ef129bfb67e,"S4 matrix (py3.14, full)",S4,py3.14,full,success,23.0
 baseline,,master,,42967386121,d7197eb20a25b7487ceac7bd195e7ef129bfb67e,"S2 tests (py3.13, no extras)",S2,,,success,10.0
