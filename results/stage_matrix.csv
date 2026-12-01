@@ -1,0 +1,11 @@
+bug_id,category,expected_stage,S1,S2,S3,S4,S5,caught_by_any,caught_by_S2_only_baseline,total_compute_s,wall_clock_s
+01,C1,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,192.0,43.0
+02,C1,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,161.0,46.0
+03,C1,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,167.0,58.0
+04,C1,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,152.0,31.0
+05,C2,none,pass,pass,pass,pass,pass,no,no,502.0,393.0
+06,C2,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,156.0,46.0
+07,C2,S2,pass,FAIL,FAIL,FAIL,FAIL,yes,yes,179.0,52.0
+08,C6,S1,FAIL,pass,pass,pass,pass,yes,no,520.0,381.0
+09,C6,S1,FAIL,pass,pass,pass,pass,yes,no,507.0,378.0
+10,C6,S1,FAIL,pass,pass,pass,pass,yes,no,344.0,233.0
